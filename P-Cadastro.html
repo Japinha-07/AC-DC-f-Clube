@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+    <link rel="stylesheet" href="CSS-geral.css">
+    <link rel="icon" type="image/png" href="Icone-Principal.png">
+</head>
+<style>
+    body{
+        background-color: rgb(78, 74, 74);
+        align-items: center;
+        height: 100vh;
+        width: auto;
+        margin: 0;
+    }
+    .container{
+        background:linear-gradient(to right, gray, rgb(170, 31, 31));
+        margin: 0 auto;
+        justify-content: center;
+        display: flex;
+        align-items: center;
+        border-radius: 4%;
+        width: 580px;
+        height: 770px;
+       
+    }
+    button{
+        border-radius: 25px;
+        color: rgb(52, 180, 180);
+        cursor: pointer;
+    }
+</style>
+<body>
+     <header>
+         <img src="icone2.jpg">
+         <h1 class="titulo">Cadastro</h1>
+            <a href="index.html"> 
+                <img src="Home.png" class="imagem-home"> 
+            </a>
+     </header>
+     <br> <br>
+    
+        <div class="container">
+            
+            <form id="Cadastro">
+                <h1>Cadastrar-se</h1> 
+                <b>Nome:</b> 
+                <input type="text" placeholder="Digite seu Nome" required>
+                <br> <br><b>Telefone:</b> 
+                <input type="text"  placeholder="Digite seu Telefone" required>
+                <br> <br><b>Email:</b> 
+                <input type="email"  placeholder="Digite seu Email" required>
+                <br> <br><b>Data de Nascimento:</b> 
+                <input type="date">
+                <br> <br><b>Endereço:</b> 
+                <input type="text" placeholder="Digite seu Endereço" required>
+                <br> <br><b>CPF:</b> 
+                <input type="text" placeholder="Digite seu CPF" required>
+
+                <br> <br><b>Genero:</b> <br>
+                <input type="radio" name="nome">Masculino
+                <input type="radio" name="nome">Feminino
+                <input type="radio" name="nome">Outros
+                
+                <br> <br><b>Estado Civil:</b> <br>
+                <input type="radio">Solteiro
+                <input type="radio">Casado
+                <input type="radio">Viuvo
+                <input type="radio">Divorciado
+
+                <br> <br><b>Recomendações:</b><br>
+                <input type="checkbox">Parentes
+                <input type="checkbox">Amigos
+                <input type="checkbox">Redes Sociais
+                <input type="checkbox">Gosto pela Banda
+                <input type="checkbox">Outros
+
+                
+
+                <br><br><br><b>Usuario:</b><br>
+                <input type="text" required>
+                <br><br><b>Senha:</b><br>
+                <input type="text" required>
+                <br><br><b>Confirmar Senha:</b><br>
+                <input type="text"required>
+
+
+                <br> <br>
+                <br> <br> 
+
+                <button type="submit">Cadastrar-se</button>
+                <button type="submit">Cancelar</button>
+    
+            </form>
+            
+        </div>
+        <br><br><br><br>
+        
+        <footer>
+            <div class="footer">
+        <p>© 2025. Todos os Direitos Reservados.</p>
+           </div>
+        </footer>
+        
+</body>
+</html>
